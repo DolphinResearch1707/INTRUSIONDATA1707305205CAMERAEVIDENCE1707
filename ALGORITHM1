@@ -1,0 +1,9 @@
+Submit the Sample image for filtering
+F(i,j)=z(i,j) # Heuristics
+Calculate the Edge Map of Palmprint using edge detection method;
+Edge(i,j)=Z(i,j) Edge Detection MASK;
+Compute the magnitude using /*Sum All Pixels of 45 Degree apart*/
+Angle@=<<<Angle@ij
+/*k=0,1000,315;
+/*size of Image=Min*/
+End
